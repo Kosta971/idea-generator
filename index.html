@@ -1,1 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Генератор идей 🚀</title>
+  <style>
+    body {
+      background: #0d0d0d;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #1e90ff;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #63b3ff;
+    }
+    #idea {
+      margin-top: 30px;
+      font-size: 1.5em;
+      max-width: 600px;
+    }
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9em;
+      color: #888;
+    }
+    footer a {
+      color: #1e90ff;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>💡 Генератор идей</h1>
+  <button onclick="generateIdea()">Сгенерировать идею</button>
+  <p id="idea"></p>
 
+  <footer>
+    Сделано для GitHub Pages 🚀 | <a href="https://github.com/" target="_blank">GitHub</a>
+  </footer>
+
+  <script>
+    const ideas = [
+      "Создать приложение, которое подбирает мем под настроение.",
+      "Криптовалюта для котов 🐱 — CatCoin.",
+      "Мини-игра прямо в визитке сайта.",
+      "Сайт, который учит 1 новому слову каждый день.",
+      "Рандомайзер: какой фильм смотреть вечером?",
+      "Онлайн-казино, где вместо денег — печеньки 🍪.",
+      "AI, который придумывает шутки в стиле стендаперов.",
+      "Маркетплейс идей: продавай и покупай вдохновение.",
+      "Сервис донатов для блогеров с голосовыми сообщениями.",
+      "Приложение, где каждое фото автоматически превращается в аниме."
+    ];
+
+    function generateIdea() {
+      const idea = ideas[Math.floor(Math.random() * ideas.length)];
+      document.getElementById("idea").innerText = idea;
+    }
+  </script>
+</body>
+</html>
